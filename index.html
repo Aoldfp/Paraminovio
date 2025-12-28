@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Para Cristian — 2 años</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div>
+        <h1 id="title">Para Cristian</h1>
+        <p id="subtitle">Celebrando 2 años — 28/12/2025</p>
+      </div>
+      <div class="hero-actions">
+        <div class="heart" id="heart">❤</div>
+        <div class="controls">
+          <button id="revealBtn">Ver sorpresa</button>
+          <button id="photosBtn">Galería</button>
+          <button id="musicBtn">Reproducir canción</button>
+        </div>
+      </div>
+    </header>
+
+    <section id="surprise" class="card hidden">
+      <h2>¡Feliz aniversario, Cristian!</h2>
+      <div id="messages" class="messages"></div>
+      <button id="nextMsg">Siguiente</button>
+    </section>
+
+    <section id="story" class="card story">
+      <h3>Nuestras cosas favoritas</h3>
+      <div class="themes">
+        <div class="theme">🎮 Videojuegos</div>
+        <div class="theme">🍲 Comida</div>
+        <div class="theme">🤗 Abrazos y besos</div>
+        <div class="theme">🏠 Sueños de vivir juntos</div>
+        <div class="theme">🚶‍♂️ Paseos de la mano</div>
+        <div class="theme">🏡 Visitas a casa</div>
+      </div>
+    </section>
+
+    <section id="slideshow" class="card slideshow">
+      <h3>Recuerdos</h3>
+      <div id="slideWrap">
+        <button id="slidePrev" class="nav">◀</button>
+        <div id="slide" class="slide"></div>
+        <button id="slideNext" class="nav">▶</button>
+      </div>
+      <div id="slideCaption" class="caption"></div>
+    </section>
+
+  </div>
+
+  <!-- Note: gallery modal removed; use the slideshow section below -->
+
+  <audio id="audioPlayer" src="JVKE - oh to be loved (Official Lyric Video).mp3" preload="none"></audio>
+
+  <!-- Intro overlay: preguntas y selección -->
+  <div id="introOverlay" class="overlay">
+    <div class="overlay-content">
+      <div id="q1" class="question">
+        <h2>¿Somos la mejor pareja de todas?</h2>
+        <div class="choices">
+          <button class="opt" data-answer="no">No</button>
+          <button class="opt" data-answer="yes">Sí</button>
+        </div>
+      </div>
+      <div id="q2" class="question hidden">
+        <h2>¿Quieres probar que haríamos lo que sea por el otro?</h2>
+        <div class="choices">
+          <button class="opt" data-answer="no2">No</button>
+          <button class="opt" data-answer="yes2">Sí</button>
+        </div>
+      </div>
+      <div id="chooseChar" class="question hidden">
+        <h2>Elige personaje</h2>
+        <div class="choices char-choices">
+          <button id="pickCris" class="char-btn">
+            <img src="Cris.gif" alt="Cristian" class="charSprite" />
+            <div>Cristian</div>
+          </button>
+          <button id="pickAdolfo" class="char-btn">
+            <img src="Adolfo.gif" alt="Adolfo" class="charSprite" />
+            <div>Adolfo</div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Game canvas and HUD -->
+  <div id="gameArea" class="hidden">
+    <canvas id="gameCanvas"></canvas>
+    <div id="hud">
+      <div id="hearts" aria-hidden="true"></div>
+      <div id="gameMsg" class="gameMsg hidden"></div>
+    </div>
+  </div>
+
+  <canvas id="miniMap" width="240" height="96"></canvas>
+
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
